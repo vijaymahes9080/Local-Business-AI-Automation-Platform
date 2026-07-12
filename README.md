@@ -6,15 +6,28 @@ This is an open-source, lightweight, and highly extensible **Local Business AI A
 
 ## Key Features
 
-The platform provides a unified, glassmorphic dark-theme command dashboard split into 7 interactive panels:
+The platform provides a unified, glassmorphic dark-theme command dashboard split into 8 interactive panels:
 
 1. **Innovation Dashboard**: Track business metrics, growth trends using custom inline SVG charts, chronological logs, and calendar schedules.
 2. **Automation Studio**: Design message-to-action pipelines using drag-and-drop nodes (Triggers, Conditions, Actions) on a custom coordinate-mapped grid canvas with visual execution highlighting.
+   
+   ![Automation Studio Node Canvas](src/assets/automation_studio_preview.png)
+
 3. **AI Control Center**: Fine-tune LLM engines (Ollama, Gemini, GPT), tone parameters, system prompt personas, and index local knowledge documents (RAG context).
-4. **Analytics Console**: Monitor customer satisfaction (CSAT) rings, sentiment analyzer breakdowns, and system latency metrics.
-5. **Simulator Portal**: Test AI responses inside simulated WhatsApp chats, Web Chat widgets, and a voice SIP call interface utilizing the browser's native Speech Synthesis (Web Speech API).
-6. **Mobile Companion App**: A simulated smartphone screen representing the merchant app, supportingunified inbox logs, notifications, and manual operator overrides.
-7. **Integrations Hub**: Manage API keys, webhook logs, and simulate POST webhooks from external gateways (Stripe, HubSpot CRM) to test automation triggers.
+4. **Voice Agent & Campaign Studio**: Configure custom acoustic personas, record/process voice clones, and launch auto-dial outbound call campaigns.
+   
+   ![AI Voice Agent Avatar](src/assets/ai_voice_avatar.png)
+
+5. **Analytics Console**: Monitor customer satisfaction (CSAT) rings, sentiment analyzer breakdowns, and system latency metrics.
+   
+   ![Analytics Dashboard Console](src/assets/analytics_dashboard_preview.png)
+
+6. **Simulator Portal**: Test AI responses inside simulated WhatsApp chats, Web Chat widgets, and a voice SIP call interface utilizing the browser's native Speech Synthesis (Web Speech API).
+   
+   ![Simulator Portal Channels](src/assets/simulator_portal_preview.png)
+
+7. **Mobile Companion App**: A simulated smartphone screen representing the merchant app, supporting unified inbox logs, notifications, and manual operator overrides.
+8. **Integrations Hub**: Manage API keys, webhook logs, and simulate POST webhooks from external gateways (Stripe, HubSpot CRM) to test automation triggers.
 
 ---
 
