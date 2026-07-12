@@ -9,7 +9,8 @@ import {
   Network, 
   Bell, 
   X, 
-  Loader2 
+  Loader2,
+  Mic
 } from 'lucide-react';
 
 // Import subcomponents
@@ -20,6 +21,7 @@ import { AnalyticsConsole } from './components/AnalyticsConsole';
 import { SimulatorPortal } from './components/SimulatorPortal';
 import { MobileCompanion } from './components/MobileCompanion';
 import { IntegrationsHub } from './components/IntegrationsHub';
+import { VoiceCloneLab } from './components/VoiceCloneLab';
 
 interface ToastMessage {
   id: string;
@@ -118,6 +120,10 @@ const App: React.FC = () => {
             <Bot />
             <span>AI Control Center</span>
           </a>
+          <a className={`menu-item ${activeTab === 'voice-lab' ? 'active' : ''}`} onClick={() => setActiveTab('voice-lab')}>
+            <Mic />
+            <span>Voice Agent Studio</span>
+          </a>
           <a className={`menu-item ${activeTab === 'analytics' ? 'active' : ''}`} onClick={() => setActiveTab('analytics')}>
             <BarChart3 />
             <span>Analytics Console</span>
@@ -190,6 +196,13 @@ const App: React.FC = () => {
         )}
         {activeTab === 'integrations' && (
           <IntegrationsHub 
+            db={db} 
+            setDb={setDb} 
+            addNotification={addNotification} 
+          />
+        )}
+        {activeTab === 'voice-lab' && (
+          <VoiceCloneLab 
             db={db} 
             setDb={setDb} 
             addNotification={addNotification} 
