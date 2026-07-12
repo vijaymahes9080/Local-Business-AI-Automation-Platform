@@ -72,3 +72,10 @@ http://localhost:3000
 2. Scroll to the bottom to monitor the **API Telemetry Logs Console**.
 3. Under **Webhook Simulation**, click **POST Stripe Webhook** or **POST CRM Webhook**.
 4. The terminal console immediately records the incoming Stripe charge event, marking customer transactions as PAID in the background.
+
+---
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](file:///d:/current%20project/Local%20Business%20AI%20Automation%20Platform/LICENSE) file for details.
+
